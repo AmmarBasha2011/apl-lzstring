@@ -1,20 +1,20 @@
 {
-  "name": "lzstring",
-  "package": "lzstring",
-  "version": "1.0.0",
-  "title": "مكتبة lzstring — مكتبة lzstring للغة APL للغة APL",
-  "description": "مكتبة lzstring للغة APL. كلمات عربية للغة APL تلف حزمة lzstring.",
-  "entry": "lzstring_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lzstring"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lzstring"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lzstring"
+ "name": "lzstring",
+ "package": "lzstring",
+ "version": "1.0.0",
+ "title": "مكتبة lzstring للغة APL",
+ "description": "مكتبة lzstring للغة APL. كلمات عربية للغة APL تلف حزمة lzstring.",
+ "entry": "lzstring_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lzstring"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lzstring"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lzstring"
 }
